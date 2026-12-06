@@ -96,10 +96,10 @@
     * [Standards Review Committee](https://standards.ieee.org/about/sasb/revcom/) (2017)
     * Standards Coordinating Committee (SCC) Coordinator (2017-2018) 
   * [Entity Collaborative Activities Governance Board](https://standards.ieee.org/about/bog/cag/) (2023-2025)
-    * [Industry Connections Committee](https://standards.ieee.org/about/bog/iccom/) (2016-2026) and Chair (2018-2025)
+    * [Industry Connections Committee](https://standards.ieee.org/about/bog/iccom/) (2016-2027) and Chair (2018-2025)
   * [Awards and Recognition Committee](https://standards.ieee.org/about/bog/arcom/) (2016-2017)
   * [Standards Education Committee](https://www.standardsuniversity.org/standards-education-committee/) (2017-2020) 
-  * [Strategic and Emerging Standards Committee](https://standards.ieee.org/wp-content/uploads/import/documents/other/SESCom-Operations_Manual.pdf) (2020-2026)
+  * [Strategic and Emerging Standards Committee](https://standards.ieee.org/wp-content/uploads/import/documents/other/SESCom-Operations_Manual.pdf) (2020-2027) and Chair (2027)
 * [IEEE Photonics Society](https://en.wikipedia.org/wiki/IEEE_Photonics_Society)
   * Organizer and Chair, the Future of Broadband Access Panel, the Broadband Access Technologies Session for the 2000 IEEE/LEOS Summer Topical Meetings, July 27, 2000, Aventura, Florida
 * [IEEE Technical Activities Board](https://ta.ieee.org/) (IEEE TAB)
