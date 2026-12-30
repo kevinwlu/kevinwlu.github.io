@@ -28,7 +28,7 @@
 
 ## Courses Taught
 * Stevens PRV 101 [First Year Experience](https://github.com/kevinwlu/fye), Fall Semesters 2024 – present
-* Stevens EE 181 [Seminar in Electrical Engineering](https://github.com/kevinwlu/ece), Fall 2026
+* Stevens EE 181 [Seminar in Electrical Engineering](https://github.com/kevinwlu/ece), Fall 2026 – present
 * Stevens CPE/EE 322 [Engineering Design VI](https://sites.google.com/view/ece322), Fall 2017 – Spring 2025
 * Stevens CPE/EE 400 Research, Fall 2022 – Fall 2023
 * Stevens CPE/EE 423 [Engineering Design VII](https://sites.google.com/view/ece423), Fall Semesters 2017 – present
@@ -89,7 +89,7 @@
   * Organizer and Chair, IEEE GLOBECOM Session on Asynchronous Transfer Mode Technology, Dallas, Texas, November 30, 1989
 * [IEEE Standards Association](https://standards.ieee.org/) (IEEE SA) 
   * [Standards Board](https://standards.ieee.org/about/sasb/) (2016-2025)
-    * [Audit Committee](https://standards.ieee.org/about/sasb/audcom/) (2019-2026) and Chair (2021-2024)
+    * [Audit Committee](https://standards.ieee.org/about/sasb/audcom/) (2019-2027) and Chair (2021-2024)
     * [New Standards Committee](https://standards.ieee.org/about/sasb/nescom/) (2013-2016, 2018-2019)
     * [Patent Committee](https://standards.ieee.org/about/sasb/patcom/) (2023-2025)
     * [Procedures Committee](https://standards.ieee.org/about/sasb/procom/) (2020-2024)
